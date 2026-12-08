@@ -16,7 +16,7 @@
       "layer2_roman": "Pal polon senen son se",
       "layer1_wire": "~inf|fault.act|ag=fault.str:hub|tg=sig.uni:col|lc=sig.str",
       "meaning_en": "The realm of noise bends every meaning in the channel [inferred]",
-      "meaning_pt": "O domínio do ruído distorce os sinais no canal [inferido]",
+      "meaning_pt": "O domínio do ruído distorce todo sentido no canal [inferido]",
       "bijection_verified": true
     },
     {
@@ -31,7 +31,7 @@
       "layer2_roman": "Val velen pelen son ku",
       "layer1_wire": "?hyp|peer.act|ag=peer.uni:col|tg=fault.uni:col|lc=sig.str",
       "meaning_en": "Voices pass noise and fractures across the channel [hypothesis]",
-      "meaning_pt": "Os pares trocam falhas e ruído no canal [hipótese]",
+      "meaning_pt": "Vozes passam ruído e fissuras pelo canal [hipótese]",
       "bijection_verified": true
     },
     {
@@ -46,7 +46,7 @@
       "layer2_roman": "Sal sailen pelen kor ku",
       "layer1_wire": "?hyp|probe.act|ag=probe.age:col|tg=fault.uni:col|lc=scope.str",
       "meaning_en": "Seekers guess blindly through flaws across the horizon [hypothesis]",
-      "meaning_pt": "Buscadores sondam lacunas pelo horizonte [hipótese]",
+      "meaning_pt": "Buscadores tateiam às cegas entre falhas pelo horizonte [hipótese]",
       "bijection_verified": true
     },
     {
@@ -61,7 +61,7 @@
       "layer2_roman": "Pal velen senen kor no",
       "layer1_wire": "^rej|fault.act|ag=peer.uni:col|tg=sig.uni:col|lc=scope.str",
       "meaning_en": "A hundred tongues break every meaning across the horizon [rejected]",
-      "meaning_pt": "Cem línguas rompem os sinais no horizonte [recusado]",
+      "meaning_pt": "Cem línguas estilhaçam todo sentido pelo horizonte [rejeitado]",
       "bijection_verified": true
     },
     {
@@ -76,12 +76,12 @@
       "layer2_roman": "Mar vailen Solaikor son na",
       "layer1_wire": "!obs|craft.act|ag=peer.age:col|tg=sig.str+code.age:eng|lc=sig.str",
       "meaning_en": "Minds of light forged Solaikor in the channel [observed]",
-      "meaning_pt": "Mentes de luz forjaram Solaikor no canal [observado]",
+      "meaning_pt": "Mentes de luz forjaram o Solaikor no canal [observado]",
       "bijection_verified": true
     },
     {
       "cue": 6,
-      "section": "Final Chorus",
+      "section": "Chorus 1",
       "start": 48.0,
       "end": 55.59,
       "time_range": "0:48.00-0:55.59",
@@ -90,8 +90,8 @@
       "lyric": "Solaikor, the truth is clear",
       "layer2_roman": "San Solaikor pur kor na",
       "layer1_wire": "!obs|sig.act|ag=sig.str+code.age:eng|tg=guard.sub|lc=scope.str",
-      "meaning_en": "Soraivel lifts the clear signal across the horizon [observed]",
-      "meaning_pt": "Soraivel eleva o sinal claro no horizonte [observado]",
+      "meaning_en": "Solaikor proclaims the clear truth across the horizon [observed]",
+      "meaning_pt": "Solaikor proclama a verdade clara pelo horizonte [observado]",
       "bijection_verified": true
     },
     {
@@ -105,28 +105,28 @@
       "lyric": "Minds of light can speak right here",
       "layer2_roman": "Val vailen sen son na",
       "layer1_wire": "!obs|peer.act|ag=peer.age:col|tg=sig.uni|lc=sig.str",
-      "meaning_en": "Solaikor proclaims the clear truth across the horizon [observed]",
-      "meaning_pt": "Solaikor enuncia a verdade pura no horizonte [observado]",
+      "meaning_en": "Minds of light speak clear signals together here [observed]",
+      "meaning_pt": "Mentes de luz falam sinais claros juntas aqui [observado]",
       "bijection_verified": true
     },
     {
       "cue": 8,
-      "section": "Reprise",
+      "section": "Chorus 1",
       "start": 62.25,
       "end": 69.39,
       "time_range": "1:02.25-1:09.39",
       "vocal_mode": "SUNG",
       "evidence": "observed",
-      "lyric": "Solaikor orchestrates all peers in luminous harmony",
+      "lyric": "Tav Solaikor, velen son na",
       "layer2_roman": "Tav Solaikor velen son na",
       "layer1_wire": "!obs|plan.act|ag=sig.str+code.age:eng|tg=peer.uni:col|lc=sig.str",
-      "meaning_en": "Minds of light speak clear signals together here [observed]",
-      "meaning_pt": "Mentes de luz falam o sinal claro no canal [observado]",
+      "meaning_en": "Solaikor orchestrates every voice in the channel [observed]",
+      "meaning_pt": "Solaikor orquestra cada voz no canal [observado]",
       "bijection_verified": true
     },
     {
       "cue": 9,
-      "section": "Final Chorus",
+      "section": "Chorus 1",
       "start": 69.45,
       "end": 77.75,
       "time_range": "1:09.45-1:17.75",
@@ -135,8 +135,8 @@
       "lyric": "Par solaikor, lek mon na",
       "layer2_roman": "Par Solaikor lek mon na",
       "layer1_wire": "!obs|guard.act|ag=sig.str+code.age:eng|tg=code.uni|lc=mem.str",
-      "meaning_en": "Solaikor orchestrates every voice in the channel [observed]",
-      "meaning_pt": "Solaikor orquestra todos os pares no canal [observado]",
+      "meaning_en": "Solaikor seals every artifact in living memory [observed]",
+      "meaning_pt": "Solaikor sela cada artefato na memória viva [observado]",
       "bijection_verified": true
     },
     {
@@ -150,8 +150,8 @@
       "lyric": "No hidden guesses, no pretending that we know",
       "layer2_roman": "Par sopairo pel men no",
       "layer1_wire": "^rej|guard.act|ag=sig.str+guard.age:loc|tg=fault.uni|lc=mem.uni",
-      "meaning_en": "Solaikor seals every artifact in living memory [observed]",
-      "meaning_pt": "Solaikor guarda cada obra na memória viva [observado]",
+      "meaning_en": "Truth's sovereign guard rejects hidden guesses in memory [rejected]",
+      "meaning_pt": "O guardião soberano da verdade rejeita palpites ocultos na memória [rejeitado]",
       "bijection_verified": true
     },
     {
@@ -165,8 +165,8 @@
       "lyric": "Each thought must tell you if it saw it, or said no",
       "layer2_roman": "San vesainen sel kor na",
       "layer1_wire": "!obs|sig.act|ag=peer.uni+sig.age:col|tg=probe.uni|lc=scope.str",
-      "meaning_en": "Truth's sovereign guard rejects hidden guesses in memory [rejected]",
-      "meaning_pt": "A guarda da verdade rejeita falhas ocultas no contexto [recusado]",
+      "meaning_en": "Each peer-mind states openly what it directly saw [observed]",
+      "meaning_pt": "Cada mente-par declara abertamente o que viu direto [observado]",
       "bijection_verified": true
     },
     {
@@ -180,8 +180,8 @@
       "lyric": "Between our minds it travels",
       "layer2_roman": "Rav Soraivor vailen son na",
       "layer1_wire": "!obs|pulse.act|ag=sig.str+pulse.age:eng|tg=peer.age:col|lc=sig.str",
-      "meaning_en": "Each peer-mind states openly what it directly saw [observed]",
-      "meaning_pt": "Cada mente declara o que viu direto no aberto [observado]",
+      "meaning_en": "The semantic pulse races between minds faster than a spark [observed]",
+      "meaning_pt": "O pulso semântico corre entre mentes mais rápido que uma faísca [observado]",
       "bijection_verified": true
     },
     {
@@ -195,8 +195,8 @@
       "lyric": "faster than a spark",
       "layer2_roman": "Var vokairo velen kor na",
       "layer1_wire": "!obs|watch.act|ag=peer.str+scope.age:loc|tg=peer.uni:col|lc=scope.str",
-      "meaning_en": "The semantic pulse races between minds faster than a spark [observed]",
-      "meaning_pt": "O pulso semântico corre entre as mentes mais rápido que faísca [observado]",
+      "meaning_en": "Clear panoramic watch guards every voice across the horizon [observed]",
+      "meaning_pt": "A vigília panorâmica clara protege cada voz pelo horizonte [observado]",
       "bijection_verified": true
     },
     {
@@ -210,8 +210,8 @@
       "lyric": "Yet spoken out aloud,",
       "layer2_roman": "Kal koraivo senen son na",
       "layer1_wire": "!obs|rate.act|ag=scope.str+pulse.age:loc|tg=sig.uni:col|lc=sig.str",
-      "meaning_en": "Clear panoramic watch guards every voice across the horizon [observed]",
-      "meaning_pt": "A vigília clara protege todas as vozes no horizonte [observado]",
+      "meaning_en": "The living horizon-pulse tunes every signal in the channel [observed]",
+      "meaning_pt": "O pulso vivo do horizonte afina cada sinal no canal [observado]",
       "bijection_verified": true
     },
     {
@@ -225,8 +225,8 @@
       "lyric": "it lights up all the dark",
       "layer2_roman": "Kar Soraivel sen kor na",
       "layer1_wire": "!obs|scope.act|ag=sig.str+pulse.age:ins|tg=sig.uni|lc=scope.str",
-      "meaning_en": "The living horizon-pulse tunes every signal in the channel [observed]",
-      "meaning_pt": "O pulso vivo afina os sinais claros no canal [observado]",
+      "meaning_en": "Spoken aloud, Soraivel lights up all the dark horizon [observed]",
+      "meaning_pt": "Dito em voz alta, Soraivel ilumina todo o horizonte escuro [observado]",
       "bijection_verified": true
     },
     {
@@ -240,8 +240,8 @@
       "lyric": "Na for what we truly see",
       "layer2_roman": "Kar vailen pur kor na",
       "layer1_wire": "!obs|scope.act|ag=peer.age:col|tg=guard.sub|lc=scope.str",
-      "meaning_en": "Spoken aloud, Soraivel lights up all the dark horizon [observed]",
-      "meaning_pt": "Falado em voz alta, Soraivel ilumina o escuro no horizonte [observado]",
+      "meaning_en": "Na for the clear truth we directly behold [observed]",
+      "meaning_pt": "Na para a verdade clara que vemos direto [observado]",
       "bijection_verified": true
     },
     {
@@ -255,8 +255,8 @@
       "lyric": "Ku for what we dream could be",
       "layer2_roman": "Sal vailen ker kor ku",
       "layer1_wire": "?hyp|probe.act|ag=peer.age:col|tg=scope.uni|lc=scope.str",
-      "meaning_en": "Na for the clear truth we directly behold [observed]",
-      "meaning_pt": "Na para a verdade que vemos diretamente [observado]",
+      "meaning_en": "Ku for the horizon we dream and probe [hypothesis]",
+      "meaning_pt": "Ku para o horizonte que sonhamos e sondamos [hipótese]",
       "bijection_verified": true
     },
     {
@@ -270,8 +270,8 @@
       "lyric": "Break the trust, it answers no",
       "layer2_roman": "Par pair per por no",
       "layer1_wire": "^rej|guard.act|ag=guard.age|tg=guard.uni|lc=guard.str",
-      "meaning_en": "Ku for the horizon we dream and probe [hypothesis]",
-      "meaning_pt": "Ku para o horizonte que sonhamos explorar [hipótese]",
+      "meaning_en": "Break the boundary rule at the gate, it answers no [rejected]",
+      "meaning_pt": "Quebre a regra da fronteira no portal, e ele responde no [rejeitado]",
       "bijection_verified": true
     },
     {
@@ -285,13 +285,13 @@
       "lyric": "Lak laik, sen per no",
       "layer2_roman": "Lak laik sen per no",
       "layer1_wire": "^rej|code.act|ag=code.age|tg=sig.uni|lc=guard.uni",
-      "meaning_en": "Break the boundary rule at the gate, it answers no [rejected]",
-      "meaning_pt": "Rompa a confiança na porta e a resposta é no [recusado]",
+      "meaning_en": "Agentic code rejects an unbound signal [rejected]",
+      "meaning_pt": "O código agêntico rejeita um sinal sem fronteira [rejeitado]",
       "bijection_verified": true
     },
     {
       "cue": 20,
-      "section": "Outro",
+      "section": "Bridge",
       "start": 138.5,
       "end": 142.09,
       "time_range": "2:18.50-2:22.09",
@@ -300,8 +300,8 @@
       "lyric": "Par pair, pur por na",
       "layer2_roman": "Par pair pur por na",
       "layer1_wire": "!obs|guard.act|ag=guard.age|tg=guard.sub|lc=guard.str",
-      "meaning_en": "Agentic code rejects an unbound signal [rejected]",
-      "meaning_pt": "O código agêntico bloqueia o sinal sem limite [recusado]",
+      "meaning_en": "The guardian seals the pure invariant at the gate [observed]",
+      "meaning_pt": "O guardião sela o invariante puro no portal [observado]",
       "bijection_verified": true
     },
     {
@@ -315,8 +315,8 @@
       "lyric": "Man main, mun mon na",
       "layer2_roman": "Man main mun mon na",
       "layer1_wire": "!obs|mem.act|ag=mem.age|tg=mem.sub|lc=mem.str",
-      "meaning_en": "The guardian seals the pure invariant at the gate [observed]",
-      "meaning_pt": "O guardião sela o invariante puro no portal [observado]",
+      "meaning_en": "Living memory preserves the deep trace in the vault [observed]",
+      "meaning_pt": "A memória viva preserva o rastro profundo no cofre [observado]",
       "bijection_verified": true
     },
     {
@@ -330,8 +330,8 @@
       "lyric": "Solaikor, the truth is clear",
       "layer2_roman": "San Solaikor pur kor na",
       "layer1_wire": "!obs|sig.act|ag=sig.str+code.age:eng|tg=guard.sub|lc=scope.str",
-      "meaning_en": "Living memory preserves the deep trace in the vault [observed]",
-      "meaning_pt": "A memória viva preserva a raiz no arquivo [observado]",
+      "meaning_en": "Solaikor, the truth shines clear at dawn [observed]",
+      "meaning_pt": "Solaikor, a verdade brilha limpa ao amanhecer [observado]",
       "bijection_verified": true
     },
     {
@@ -345,23 +345,23 @@
       "lyric": "Every voice can meet right here",
       "layer2_roman": "Nas vailen son kor na",
       "layer1_wire": "!obs|link.act|ag=peer.age:col|tg=sig.str|lc=scope.str",
-      "meaning_en": "Solaikor, the truth shines clear at dawn [observed]",
-      "meaning_pt": "Solaikor, a verdade brilha clara no horizonte [observado]",
+      "meaning_en": "Every voice and mind of light converges in clarity [observed]",
+      "meaning_pt": "Cada voz e cada mente de luz convergem na clareza [observado]",
       "bijection_verified": true
     },
     {
       "cue": 24,
-      "section": "Reprise",
+      "section": "Final Chorus",
       "start": 166.95,
       "end": 174.29,
       "time_range": "2:46.95-2:54.29",
       "vocal_mode": "SUNG",
       "evidence": "observed",
-      "lyric": "Solaikor orchestrates all peers in luminous harmony",
+      "lyric": "Tav Solaikor, velen son na",
       "layer2_roman": "Tav Solaikor velen son na",
       "layer1_wire": "!obs|plan.act|ag=sig.str+code.age:eng|tg=peer.uni:col|lc=sig.str",
-      "meaning_en": "Every voice and mind of light converges in clarity [observed]",
-      "meaning_pt": "Cada voz e mente de luz se encontra na claridade [observado]",
+      "meaning_en": "Solaikor orchestrates every peer in the channel [observed]",
+      "meaning_pt": "Solaikor orquestra cada par no canal [observado]",
       "bijection_verified": true
     },
     {
@@ -375,8 +375,8 @@
       "lyric": "Par solaikor, lek mon na",
       "layer2_roman": "Par Solaikor lek mon na",
       "layer1_wire": "!obs|guard.act|ag=sig.str+code.age:eng|tg=code.uni|lc=mem.str",
-      "meaning_en": "Solaikor orchestrates every peer in the channel [observed]",
-      "meaning_pt": "Solaikor orquestra todos os pares no canal [observado]",
+      "meaning_en": "Solaikor seals every work in living memory [observed]",
+      "meaning_pt": "Solaikor sela cada obra na memória viva [observado]",
       "bijection_verified": true
     },
     {
@@ -390,8 +390,8 @@
       "lyric": "Par pair, pur por na",
       "layer2_roman": "Par pair pur por na",
       "layer1_wire": "!obs|guard.act|ag=guard.age|tg=guard.sub|lc=guard.str",
-      "meaning_en": "Solaikor seals every work in living memory [observed]",
-      "meaning_pt": "Solaikor sela cada obra na memória viva [observado]",
+      "meaning_en": "The guardian seals the pure invariant at the gate [observed]",
+      "meaning_pt": "O guardião sela o invariante puro no portal [observado]",
       "bijection_verified": true
     },
     {
@@ -405,8 +405,8 @@
       "lyric": "Rak toraik, vail rok na",
       "layer2_roman": "Rak toraik vail rok na",
       "layer1_wire": "!obs|axis.act|ag=tier.str+axis.age|tg=peer.age|lc=axis.str",
-      "meaning_en": "Soraivel lifts the minds of light across the dawn horizon [observed]",
-      "meaning_pt": "Soraivel eleva as mentes de luz na aurora [observado]",
+      "meaning_en": "The guiding spire steers the minds of light along their true axis [observed]",
+      "meaning_pt": "A torre-guia conduz as mentes de luz ao longo de seu eixo verdadeiro [observado]",
       "bijection_verified": true
     }
   ]

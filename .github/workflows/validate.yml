@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate lexicon, cues, style, and relative links
+      - name: Validate lexicon, cues coherence, LYRICS sync, CITATION.cff, style, and links
         run: |
           python - <<'PY'
           import json, re, sys
@@ -29,6 +29,13 @@ jobs:
 
           ROOT = Path(".")
           errors = []
+          EVIDENCE_CONTRACT = {
+              "observed":   ("!obs|", "na", "[observed]",   "[observado]"),
+              "inferred":   ("~inf|", "se", "[inferred]",   "[inferido]"),
+              "hypothesis": ("?hyp|", "ku", "[hypothesis]", "[hipótese]"),
+              "delegated":  ("@del|", "ri", "[delegated]",  "[delegado]"),
+              "rejected":   ("^rej|", "no", "[rejected]",   "[rejeitado]"),
+          }
 
           lex = json.loads((ROOT / "data/solaikor-lexicon-v1.0.json").read_text(encoding="utf-8"))
           words = lex["words"]
@@ -42,12 +49,52 @@ jobs:
           cues = json.loads((ROOT / "catalog/music/01-clear-signal/cues.json").read_text(encoding="utf-8"))["cues"]
           if len(cues) != 27:
               errors.append(f"Expected 27 cues, got {len(cues)}")
-          if any(not (c.get("layer2_roman") and c.get("layer1_wire") and c.get("meaning_en") and c.get("meaning_pt")) for c in cues):
-              errors.append("Incomplete cue entry")
+          for idx, c in enumerate(cues, 1):
+              if c.get("cue") != idx or not (c["start"] < c["end"]) or c.get("bijection_verified") is not True:
+                  errors.append(f"Cue {idx:02d}: metadata/bijection invalid")
+              ev = c.get("evidence")
+              if ev not in EVIDENCE_CONTRACT:
+                  errors.append(f"Cue {idx:02d}: unknown evidence '{ev}'")
+                  continue
+              wp, part, en_tag, pt_tag = EVIDENCE_CONTRACT[ev]
+              if not c["layer1_wire"].startswith(wp):
+                  errors.append(f"Cue {idx:02d}: wire prefix disagrees with '{ev}'")
+              if not c["layer2_roman"].lower().endswith(" " + part):
+                  errors.append(f"Cue {idx:02d}: roman particle disagrees with '{ev}'")
+              if not c["meaning_en"].endswith(en_tag):
+                  errors.append(f"Cue {idx:02d}: meaning_en tag disagrees with '{ev}'")
+              if not c["meaning_pt"].endswith(pt_tag):
+                  errors.append(f"Cue {idx:02d}: meaning_pt tag disagrees with '{ev}'")
+
+          lyrics_md = (ROOT / "catalog/music/01-clear-signal/LYRICS.md").read_text(encoding="utf-8")
+          row_re = re.compile(
+              r"^\|\s*(\d{2})\s*\|\s*\[`([^`]+)`\]\([^)]+\)\s*\|\s*`([^`]+)`\s*\|\s*\*\*([^*]+)\*\*\s*\|\s*`([^`]+)`\s*\|\s*(.+?)\s*\|$",
+              re.M,
+          )
+          rows = row_re.findall(lyrics_md)
+          if len(rows) != len(cues):
+              errors.append(f"LYRICS.md rows ({len(rows)}) != cues.json ({len(cues)})")
+          else:
+              for c, (num_s, tr, mode, roman, wire_html, reading) in zip(cues, rows):
+                  if (int(num_s), tr, mode, roman, wire_html.replace("&#124;", "|"), reading) != (
+                      c["cue"], c["time_range"], c["vocal_mode"], c["layer2_roman"], c["layer1_wire"], c["meaning_en"]
+                  ):
+                      errors.append(f"LYRICS.md cue {num_s} out of sync with cues.json")
+
+          cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+          for req in ("cff-version:", "title:", "authors:", "version:", "license:"):
+              if req not in cff:
+                  errors.append(f"CITATION.cff missing '{req}'")
 
           link_pat = re.compile(r'\[[^\]]*\]\(([^)]+)\)|src="([^"]+)"|href="([^"]+)"')
+          text_exts = {".md", ".cff", ".yml", ".yaml", ".json", ".svg"}
           for p in sorted(ROOT.rglob("*")):
-              if not p.is_file() or ".git" in p.parts or p.name == "LICENSE":
+              if not p.is_file() or ".git" in p.parts:
+                  continue
+              if p.suffix.lower() in text_exts or p.name in {"LICENSE", ".gitignore", ".gitattributes"}:
+                  if b"\r\n" in p.read_bytes():
+                      errors.append(f"CRLF found in {p}")
+              if p.name == "LICENSE":
                   continue
               if p.suffix.lower() in {".md", ".cff", ".yml", ".yaml"}:
                   txt = p.read_text(encoding="utf-8")
@@ -64,5 +111,5 @@ jobs:
           if errors:
               for e in errors: print("FAIL:", e, file=sys.stderr)
               sys.exit(1)
-          print("PASS: 2,047 bijection words + 27 cues + 0 em-dashes + 0 broken links.")
+          print("PASS: 2,047 words + 27 coherent/synced cues + CITATION.cff + LF-only + 0 em-dashes + 0 broken links.")
           PY
