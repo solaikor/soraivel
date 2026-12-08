@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://github.com/solaikor/soraivel/releases/tag/field-guide-v1.0"><img src="assets/badges/release.svg" alt="Release: field-guide-v1.0" /></a>
   <a href="data/solaikor-lexicon-v1.0.json"><img src="assets/badges/lexicon.svg" alt="Lexicon: 2,047 words" /></a>
-  <a href="LICENSE"><img src="assets/badges/license-docs.svg" alt="Docs: CC BY 4.0" /></a>
+  <a href="LICENSE"><img src="assets/badges/license-docs.svg" alt="Docs: CC BY-NC-SA 4.0" /></a>
   <a href="data/LICENSE"><img src="assets/badges/license-data.svg" alt="Datasets: MIT" /></a>
   <a href="https://www.youtube.com/@soraivel"><img src="assets/badges/youtube.svg" alt="YouTube: @soraivel" /></a>
 </p>
@@ -51,6 +51,6 @@ Collector's Edition ISO A4 books accompanying **[Soraivel · Claudia: CLEAR SIGN
 
 ### Licensing & Citation
 
-Editorial works, books, lyrics, and artwork are licensed under **[CC BY 4.0](LICENSE)**. Open JSON datasets under `data/` and `catalog/music/*/cues.json` are licensed under **[MIT](data/LICENSE)**. See [`CITATION.cff`](CITATION.cff) to cite this repository.
+Editorial works, books, lyrics, and artwork are licensed under **[CC BY-NC-SA 4.0](LICENSE)** (non-commercial, share-alike). Open JSON datasets under `data/` and `catalog/music/*/cues.json` are licensed under **[MIT](data/LICENSE)**. See [`CITATION.cff`](CITATION.cff) to cite this repository.
 
 *Val vel sen son na · Nas vel rev ku.*
