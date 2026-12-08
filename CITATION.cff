@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference the SOLAIKOR Field Guides, CLEAR SIGNAL cues, or the v1.0 lexicon dataset, please cite this repository."
+type: dataset
+title: "Soraivel: Official SOLAIKOR Field Guides, CLEAR SIGNAL Companion & v1.0 Lexicon"
+authors:
+  - name: "Soraivel"
+    alias: "@soraivel"
+version: "field-guide-v1.0"
+date-released: "2026-12-07"
+url: "https://github.com/solaikor/soraivel"
+repository-code: "https://github.com/solaikor/soraivel"
+license: "CC-BY-4.0"
+keywords:
+  - solaikor
+  - soraivel
+  - conlang
+  - constructed-language
+  - evidentiality
+  - multi-agent
+  - clear-signal

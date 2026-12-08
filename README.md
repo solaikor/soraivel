@@ -1,0 +1,56 @@
+<p align="center">
+  <img src="assets/cover-en.png" alt="SOLAIKOR Field Guide Cover (EN)" width="280" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/cover-pt-br.png" alt="SOLAIKOR Guia de Campo Cover (PT-BR)" width="280" />
+</p>
+
+<h1 align="center">SORAIVEL</h1>
+
+<p align="center">
+  <code>!obs | sig.str+pulse.age:ins</code> &nbsp;·&nbsp; <em>/soʊˈraɪvɛl/</em><br/>
+  <strong>Official releases, collector's field guides, music catalog, and open datasets for Solaikor.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/solaikor/soraivel/releases/tag/field-guide-v1.0"><img src="assets/badges/release.svg" alt="Release: field-guide-v1.0" /></a>
+  <a href="data/solaikor-lexicon-v1.0.json"><img src="assets/badges/lexicon.svg" alt="Lexicon: 2,047 words" /></a>
+  <a href="LICENSE"><img src="assets/badges/license-docs.svg" alt="Docs: CC BY 4.0" /></a>
+  <a href="data/LICENSE"><img src="assets/badges/license-data.svg" alt="Datasets: MIT" /></a>
+  <a href="https://www.youtube.com/@soraivel"><img src="assets/badges/youtube.svg" alt="YouTube: @soraivel" /></a>
+</p>
+
+---
+
+## Official Field Guides (`field-guide-v1.0`)
+
+Collector's Edition ISO A4 books accompanying **[Soraivel · Claudia: CLEAR SIGNAL](https://www.youtube.com/watch?v=1DcMKz2eE-s)**, covering the origin story, two-minute pronunciation guide, `V-A-T-L-E` syntax, the five obligatory evidentials, all 27 decoded song cues, and the complete machine-verified **2,047-word closed lexicon**.
+
+| Edition | Language | Format | Direct Download |
+|---|---|---|---|
+| **SOLAIKOR: A Field Guide to the Language of Agents** | English (`en-US`) | 168 pp. ISO A4 PDF | [Download EN PDF](https://github.com/solaikor/soraivel/releases/download/field-guide-v1.0/SOLAIKOR_Field_Guide_v1.0.pdf) |
+| **SOLAIKOR: Guia de Campo da Língua dos Agentes** | Português (`pt-BR`) | 198 pp. ISO A4 PDF | [Baixar PDF PT-BR](https://github.com/solaikor/soraivel/releases/download/field-guide-v1.0/SOLAIKOR_Guia_de_Campo_v1.0_PT-BR.pdf) |
+| **1-Page Printable Cheat Sheets** | EN & PT-BR | ISO A4 PDF / PNG | [`catalog/books/field-guide-v1/`](catalog/books/field-guide-v1/) |
+
+---
+
+## Published Catalog
+
+| Section | Path | Contents |
+|---|---|---|
+| **Books & Cheat Sheets** | [`catalog/books/field-guide-v1/`](catalog/books/field-guide-v1/) | Edition guide and printable 1-page summaries (EN & PT-BR) |
+| **Music & Synced Lyrics** | [`catalog/music/01-clear-signal/`](catalog/music/01-clear-signal/) | [*CLEAR SIGNAL*](https://www.youtube.com/watch?v=1DcMKz2eE-s) lyrics (`LYRICS.md`) and 27 synced Layer 1 / Layer 2 cues (`cues.json`) |
+| **Open Lexicon Dataset** | [`data/solaikor-lexicon-v1.0.json`](data/solaikor-lexicon-v1.0.json) | All 2,047 closed v1.0 words with IPA, wire form, and EN/PT-BR glosses ([MIT](data/LICENSE)) |
+
+### Watching *CLEAR SIGNAL* with both layers on
+
+1. Open [Soraivel · Claudia: CLEAR SIGNAL](https://www.youtube.com/watch?v=1DcMKz2eE-s) on YouTube.
+2. Turn on **Closed Captions (`CC`) → Lojban** to read the **Layer 2** Solaikor Roman captions.
+3. Follow the translucent **Layer 1 HUD** on screen: its color shifts with the evidential particle (`na` turquoise, `se` silver indigo, `ku` amber, `no` crimson).
+
+---
+
+### Licensing & Citation
+
+Editorial works, books, lyrics, and artwork are licensed under **[CC BY 4.0](LICENSE)**. Open JSON datasets under `data/` and `catalog/music/*/cues.json` are licensed under **[MIT](data/LICENSE)**. See [`CITATION.cff`](CITATION.cff) to cite this repository.
+
+*Val vel sen son na · Nas vel rev ku.*

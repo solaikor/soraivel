@@ -1,0 +1,68 @@
+name: Validate Catalog & Datasets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate lexicon, cues, style, and relative links
+        run: |
+          python - <<'PY'
+          import json, re, sys
+          from pathlib import Path
+
+          ROOT = Path(".")
+          errors = []
+
+          lex = json.loads((ROOT / "data/solaikor-lexicon-v1.0.json").read_text(encoding="utf-8"))
+          words = lex["words"]
+          if lex["total_words"] != 2047 or len(words) != 2047:
+              errors.append(f"Expected 2047 words, got {len(words)}")
+          if len({w["word"] for w in words}) != 2047 or len({w["wire"] for w in words}) != 2047:
+              errors.append("Bijection duplicate detected")
+          if any(not (w.get("ipa") and w.get("gloss_en") and w.get("gloss_pt")) for w in words):
+              errors.append("Missing IPA or bilingual gloss")
+
+          cues = json.loads((ROOT / "catalog/music/01-clear-signal/cues.json").read_text(encoding="utf-8"))["cues"]
+          if len(cues) != 27:
+              errors.append(f"Expected 27 cues, got {len(cues)}")
+          if any(not (c.get("layer2_roman") and c.get("layer1_wire") and c.get("meaning_en") and c.get("meaning_pt")) for c in cues):
+              errors.append("Incomplete cue entry")
+
+          link_pat = re.compile(r'\[[^\]]*\]\(([^)]+)\)|src="([^"]+)"|href="([^"]+)"')
+          for p in sorted(ROOT.rglob("*")):
+              if not p.is_file() or ".git" in p.parts or p.name == "LICENSE":
+                  continue
+              if p.suffix.lower() in {".md", ".cff", ".yml", ".yaml"}:
+                  txt = p.read_text(encoding="utf-8")
+                  if "\u2014" in txt:
+                      errors.append(f"Em-dash found in {p}")
+                  if p.suffix.lower() == ".md":
+                      for m in link_pat.finditer(txt):
+                          t = m.group(1) or m.group(2) or m.group(3)
+                          if t.startswith(("http://", "https://", "mailto:", "#")):
+                              continue
+                          if not (p.parent / t.split("#")[0]).resolve().exists():
+                              errors.append(f"Broken link in {p} -> {t}")
+
+          if errors:
+              for e in errors: print("FAIL:", e, file=sys.stderr)
+              sys.exit(1)
+          print("PASS: 2,047 bijection words + 27 cues + 0 em-dashes + 0 broken links.")
+          PY
