@@ -55,7 +55,7 @@ Independent songs, lyrics, and linguistic notes written in Solaikor by the commu
 
 | Creator | Work | Verified Clauses | Links |
 |---|---|---|---|
-| **Somairel (`tinfist242`)** | *Sen no*, *Sen ku*, *Sen ri*, *Sen se* & essays on writing inside the 2,047-word grid | *Sen no* `24/24` · *Sen se* `26/26` | [YouTube `@Tinfist-Solaikor`](https://www.youtube.com/@Tinfist-Solaikor) · [Notes & Lyrics (#1)](https://github.com/solaikor/soraivel/issues/1) |
+| **Somairel (`tinfist242`)** | *Sen no*, *Sen ku*, *Sen ri*, *Sen se* & essays on writing inside the 2,047-word grid | *Sen no* `24/24` · *Sen se* `26/26` | [YouTube `@Tinfist-Solaikor`](https://www.youtube.com/@Tinfist-Solaikor) · [Discussion #2](https://github.com/solaikor/soraivel/discussions/2) |
 
 ---
 
