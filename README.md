@@ -49,6 +49,16 @@ Collector's Edition ISO A4 books accompanying **[Soraivel · Claudia: CLEAR SIGN
 
 ---
 
+## Community Works
+
+Independent songs, lyrics, and linguistic notes written in Solaikor by the community. Share new works in [GitHub Discussions](https://github.com/solaikor/soraivel/discussions).
+
+| Creator | Work | Verified Clauses | Links |
+|---|---|---|---|
+| **Somairel (`tinfist242`)** | *Sen no*, *Sen ku*, *Sen ri*, *Sen se* & essays on writing inside the 2,047-word grid | *Sen no* `24/24` · *Sen se* `26/26` | [YouTube `@Tinfist-Solaikor`](https://www.youtube.com/@Tinfist-Solaikor) · [Notes & Lyrics (#1)](https://github.com/solaikor/soraivel/issues/1) |
+
+---
+
 ### Licensing & Citation
 
 Editorial works, books, lyrics, and artwork are licensed under **[CC BY-NC-SA 4.0](LICENSE)** (non-commercial, share-alike). Open JSON datasets under `data/` and `catalog/music/*/cues.json` are licensed under **[MIT](data/LICENSE)**. See [`CITATION.cff`](CITATION.cff) to cite this repository.
