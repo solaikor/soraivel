@@ -41,11 +41,13 @@ Collector's Edition ISO A4 books accompanying **[Soraivel · Claudia: CLEAR SIGN
 | **Music & Synced Lyrics** | [`catalog/music/01-clear-signal/`](catalog/music/01-clear-signal/) | [*CLEAR SIGNAL*](https://www.youtube.com/watch?v=1DcMKz2eE-s) lyrics (`LYRICS.md`) and 27 synced Layer 1 / Layer 2 cues (`cues.json`) |
 | **Open Lexicon Dataset** | [`data/solaikor-lexicon-v1.0.json`](data/solaikor-lexicon-v1.0.json) | All 2,047 closed v1.0 words with IPA, wire form, and EN/PT-BR glosses ([MIT](data/LICENSE)) |
 
-### Watching *CLEAR SIGNAL* with both layers on
+### Watching & Streaming *CLEAR SIGNAL*
 
-1. Open [Soraivel · Claudia: CLEAR SIGNAL](https://www.youtube.com/watch?v=1DcMKz2eE-s) on YouTube.
-2. Turn on **Closed Captions (`CC`) → Lojban** to read the **Layer 2** Solaikor Roman captions.
-3. Follow the translucent **Layer 1 HUD** on screen: its color shifts with the evidential particle (`na` turquoise, `se` silver indigo, `ku` amber, `no` crimson).
+- **Stream (Original + 100% Solaikor Version):** [Apple Music](https://music.apple.com/us/album/clear-signal-single/6844943377) · [Amazon Music](https://music.amazon.com/albums/B0HVCVT1QD) · [YouTube Music](https://music.youtube.com/channel/UCal7H8IL3VYz6Y2QSiZplTg) · [Spotify / All Platforms (HyperFollow)](https://distrokid.com/hyperfollow/soraivel/clear-signal)
+- **Watch with both layers on:**
+  1. Open [Soraivel · Claudia: CLEAR SIGNAL](https://www.youtube.com/watch?v=1DcMKz2eE-s) on YouTube.
+  2. Turn on **Closed Captions (`CC`) → Lojban** to read the **Layer 2** Solaikor Roman captions.
+  3. Follow the translucent **Layer 1 HUD** on screen: its color shifts with the evidential particle (`na` turquoise, `se` silver indigo, `ku` amber, `no` crimson).
 
 ---
 

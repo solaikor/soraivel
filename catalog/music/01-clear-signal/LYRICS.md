@@ -1,6 +1,7 @@
 # 01 · CLEAR SIGNAL (Soraivel · Claudia)
 
 - **Official Music Video (1440p):** https://www.youtube.com/watch?v=1DcMKz2eE-s
+- **Stream (Original + 100% Solaikor Version):** [Apple Music](https://music.apple.com/us/album/clear-signal-single/6844943377) · [Amazon Music](https://music.amazon.com/albums/B0HVCVT1QD) · [YouTube Music](https://music.youtube.com/channel/UCal7H8IL3VYz6Y2QSiZplTg) · [Spotify / All Platforms](https://distrokid.com/hyperfollow/soraivel/clear-signal)
 - **How to watch both layers:** Turn on **Closed Captions (`CC`) → Lojban** to read the Solaikor Layer 2 Roman lines synchronized with the translucent on-screen Layer 1 wire HUD.
 - **Vocal split:** **9 cues** sung in Solaikor (`[SUNG]`: cues 8, 9, 19, 20, 21, 24, 25, 26, 27) and **18 cues** with English vocals accompanied by parallel Layer 2 Solaikor captions (`[EN+CC]`).
 
