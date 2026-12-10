@@ -46,6 +46,10 @@ Provenance anchors attach to the end of a Layer 1 wire frame with `$` (up to 8 s
 - **Prefix vs. Suffix pacing:** Because Layer 1 evidential tags *lead* on screen (`!obs|`) while Layer 2 particles *trail* in voice (`na`), visual HUD overlays can reveal epistemic certainty before the vocal resolves the clause.
 - **Handling external context in songs:** Keep the Solaikor vocal strictly inside the closed 2,047-word grammar, and carry external names or pointers through a contrasting channel (natural-language counterpoint, on-screen Layer 1 wire HUD, or intentional rhythmic rest).
 
+### Full Layer 1 Spec & `SolaikorBus` (Coming with the Technical Paper)
+
+This repository currently hosts the **Layer 2** Field Guides, music catalog, and 2,047-word lexicon. The full **Layer 1** core specification (including typed `ExternalRef`, `$` provenance anchors, compound propositional nexuses `cau`/`cnd`/`seq`/`del`, `solaikor.env/1` transport envelopes, and the formally checked `SolaikorBus` epistemic state machine) is already implemented and will be published publicly alongside the technical paper. If you are thinking about Layer 1 protocol extensions or RFCs, keep in mind those primitives already exist in the core spec.
+
 ---
 
 ## 3. Official HUD Evidential Color Spec
