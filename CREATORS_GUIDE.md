@@ -4,13 +4,13 @@ A concise reference for musicians, video creators, and writers composing in **So
 
 ---
 
-## 1. Validate a Full Song in Seconds
+## 1. Validate Multi-Clause Texts & Full Lyrics in Seconds
 
-Use the browser-based **Full-Song / Batch Validator** at **[solaikor.com/#playground](https://solaikor.com/#playground)** (click **Full-Song / Batch Validator**):
+Use the browser-based **Batch Validator (Multi-Clause)** at **[solaikor.com/#playground](https://solaikor.com/#playground)** (click **Batch Validator (Multi-Clause)**):
 
-1. Paste one Layer 2 Solaikor clause per line. Blank lines, `# comments`, and optional `[Verse 1]` / `[Chorus]` section headers are supported.
+1. Paste any multi-clause Layer 2 Solaikor text (agent transcripts, dialogues, essays, or full song lyrics), one clause per line. Blank lines, `# comments`, and optional `[Section]` headers are supported.
 2. Every clause is verified locally against the exact closed 2,047-word bijection, V-S-O arity (`3-6` tokens), and `E_FORBIDDEN_AIKO`.
-3. Click **Copy Markdown Table** (ready for GitHub Discussions or video descriptions) or **Copy `cues.json`** (ready for HUD overlays and synced subtitles).
+3. Click **Copy Markdown Table** (ready for GitHub Discussions, docs, or video descriptions) or **Copy `cues.json`** (ready for HUD overlays and synced subtitles).
 
 ---
 
