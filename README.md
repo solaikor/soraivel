@@ -51,7 +51,7 @@ Collector's Edition ISO A4 books accompanying **[Soraivel · Claudia: CLEAR SIGN
 
 ## Community Works
 
-Independent songs, lyrics, and linguistic notes written in Solaikor by the community. Share new works in [GitHub Discussions](https://github.com/solaikor/soraivel/discussions).
+Independent songs, lyrics, and linguistic notes written in Solaikor by the community. Validate full tracks with the [Batch Validator](https://solaikor.com/#playground), read the [Creator's & HUD Guide](CREATORS_GUIDE.md), and share new works (one track or project per thread) in [GitHub Discussions](https://github.com/solaikor/soraivel/discussions).
 
 | Creator | Work | Verified Clauses | Links |
 |---|---|---|---|
