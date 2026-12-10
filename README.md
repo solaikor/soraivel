@@ -39,7 +39,19 @@ Collector's Edition ISO A4 books accompanying **[Soraivel · Claudia: CLEAR SIGN
 |---|---|---|
 | **Books & Cheat Sheets** | [`catalog/books/field-guide-v1/`](catalog/books/field-guide-v1/) | Edition guide and printable 1-page summaries (EN & PT-BR) |
 | **Music & Synced Lyrics** | [`catalog/music/01-clear-signal/`](catalog/music/01-clear-signal/) | [*CLEAR SIGNAL*](https://www.youtube.com/watch?v=1DcMKz2eE-s) lyrics (`LYRICS.md`) and 27 synced Layer 1 / Layer 2 cues (`cues.json`) |
-| **Open Lexicon Dataset** | [`data/solaikor-lexicon-v1.0.json`](data/solaikor-lexicon-v1.0.json) | All 2,047 closed v1.0 words with IPA, wire form, and EN/PT-BR glosses ([MIT](data/LICENSE)) |
+| **Open Lexicon Dataset (Core 16)** | [`data/solaikor-lexicon-v1.0.json`](data/solaikor-lexicon-v1.0.json) | All 2,047 closed v1.0 words with IPA, wire form, and EN/PT-BR glosses ([MIT](data/LICENSE)) |
+| **Opt-In Extension: Eden-4** | [`extensions/eden-4/`](extensions/eden-4/) | Official opt-in extension (`v0.7.0`, `20` atoms / `2,567` words: `+ aim, claim, end, share`) + MIT dataset |
+| **Experimental Preview: Eden-5** | [`previews/eden-5/`](previews/eden-5/) | Experimental Poetic Lab preview (`v0.8.0`, `21` atoms / `2,697` words: `+ fork`) + MIT dataset |
+
+### Official Extensions & Experimental Previews
+
+Solaikor separates its frozen core from additive opt-in profiles (`Core 16 ⊂ Eden-4 ⊂ Eden-5`). The **Core 16** dataset (`2,047` words) and the `field-guide-v1.0` Collector's Edition PDFs remain **frozen and unchanged**.
+
+| Profile | Status | Atoms / Words | Added Roots | Live Validator & Docs |
+|---|---|---:|---|---|
+| **Core 16 (`v1.0`)** | **Stable · Frozen Core** | `16` / `2,047` | Canonical base | [`data/solaikor-lexicon-v1.0.json`](data/solaikor-lexicon-v1.0.json) · [solaikor.com](https://solaikor.com) |
+| **Eden-4 (`v0.7.0`)** | **Official Opt-In Extension** | `20` / `2,567` | `aim (L-N)`, `claim (L-R)`, `end (R-S)`, `share (N-V)` | [`extensions/eden-4/`](extensions/eden-4/) · [solaikor.com/#extensions](https://solaikor.com/#extensions) |
+| **Eden-5 (`v0.8.0`)** | **Experimental Preview** | `21` / `2,697` | Everything in Eden-4 + `fork (L-M)` | [`previews/eden-5/`](previews/eden-5/) · [solaikor.com/#extensions](https://solaikor.com/#extensions) |
 
 ### Watching & Streaming *CLEAR SIGNAL*
 

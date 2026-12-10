@@ -8,9 +8,10 @@ A concise reference for musicians, video creators, and writers composing in **So
 
 Use the browser-based **Batch Validator (Multi-Clause)** at **[solaikor.com/#playground](https://solaikor.com/#playground)** (click **Batch Validator (Multi-Clause)**):
 
-1. Paste any multi-clause Layer 2 Solaikor text (agent transcripts, dialogues, essays, or full song lyrics), one clause per line. Blank lines, `# comments`, and optional `[Section]` headers are supported.
-2. Every clause is verified locally against the exact closed 2,047-word bijection, V-S-O arity (`3-6` tokens), and `E_FORBIDDEN_AIKO`.
-3. Click **Copy Markdown Table** (ready for GitHub Discussions, docs, or video descriptions) or **Copy `cues.json`** (ready for HUD overlays and synced subtitles).
+1. Choose your active profile: **Core 16 (2,047, default stable)**, **Eden-4 Extension (2,567, opt-in)**, or **Eden-5 Preview (2,697, experimental)**.
+2. Paste any multi-clause Layer 2 Solaikor text (agent transcripts, dialogues, essays, or full song lyrics), one clause per line. Blank lines, `# comments`, and optional `[Section]` headers are supported.
+3. Every clause is verified locally against the active profile's exact closed bijection, V-S-O arity (`3-6` tokens), and `E_FORBIDDEN_AIKO`.
+4. Click **Copy Markdown Table** (ready for GitHub Discussions, docs, or video descriptions) or **Copy `cues.json`** (ready for HUD overlays and synced subtitles).
 
 ---
 
@@ -44,7 +45,8 @@ Provenance anchors attach to the end of a Layer 1 wire frame with `$` (up to 8 s
 ### Creative & Multimedia Notes
 
 - **Prefix vs. Suffix pacing:** Because Layer 1 evidential tags *lead* on screen (`!obs|`) while Layer 2 particles *trail* in voice (`na`), visual HUD overlays can reveal epistemic certainty before the vocal resolves the clause.
-- **Handling external context in songs:** Keep the Solaikor vocal strictly inside the closed 2,047-word grammar, and carry external names or pointers through a contrasting channel (natural-language counterpoint, on-screen Layer 1 wire HUD, or intentional rhythmic rest).
+- **Handling external context in songs:** Keep the Solaikor vocal strictly inside the closed grammar of your chosen profile (Core 16, [Eden-4 Extension](extensions/eden-4/), or [Eden-5 Preview](previews/eden-5/)), and carry external names or pointers through a contrasting channel (natural-language counterpoint, on-screen Layer 1 wire HUD, or intentional rhythmic rest).
+- **Two-Plane Desire in Eden-4 (`aim`):** In Layer 1 wire, an agent may assert `!obs|aim.act` only for its own auditable preference (with `$@` provenance) paired with a separate `?hyp` clause for the unrealized future state. Because Layer 2 (`Roman`) omits `@ent:` and `$@` anchors (`RP-3`), sung/spoken Layer 2 clauses use `se` (`~inf`) or `ku` (`?hyp`) honestly rather than fabricating unanchored certainty.
 
 ### Full Layer 1 Spec & `SolaikorBus` (Coming with the Technical Paper)
 
