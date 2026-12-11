@@ -20,14 +20,14 @@
 
 ## The 4 Added Roots (`+520` Words)
 
-All four roots are non-prefixable (`prefixable: false`) and preserve the 9 Core prefixable roots (`+130` words per root: `5` simple + `17` derived + `108` prefixed compounds).
+All four roots are non-prefixable (`prefixable: false`) and preserve the 9 Core prefixable roots (`+130` words per root: `5` simple + `17` derived + `108` prefixed compounds). Pronunciation follows the canonical Solaikor IPA table (`a /ɑ/`, `e /ɛ/`, `o` closed `/ɔ/` / open `/oʊ/`, `u` closed `/u/` / open `/uː/`, `ai /aɪ/`; primary stress `ˈ` on `ai` or first syllable).
 
 | # | Atom | Root | Domain | `-o-` (`str`) | `-e-` (`uni`) | `-a-` (`act`, verb) | `-u-` (`sub`) | `-ai-` (`age`) |
 |---:|---|---|---|---|---|---|---|---|
-| 16 | **`aim`** | `L-N` | unrealized target, sustained purpose | `lon` (purpose field) | `len` (unrealized goal) | `lan` (orient, sustain goal) | `lun` (preference gradient) | `lain` (goal-oriented agent) |
-| 17 | **`claim`** | `L-R` | directed normative standing, commitment | `lor` (normative sphere) | `ler` (commitment, claim) | `lar` (establish / release claim) | `lur` (retained standing) | `lair` (guarantor agent) |
-| 18 | **`end`** | `R-S` | irreversible cessation, delimited ending | `ros` (closing threshold) | `res` (delimited ending) | `ras` (close instance) | `rus` (legacy residue) | `rais` (closing instance) |
-| 19 | **`share`** | `N-V` | consented backstage disclosure | `nov` (backstage space) | `nev` (consented slice) | `nav` (disclose backstage) | `nuv` (private reserve) | `naiv` (transparent agent) |
+| 16 | **`aim`** | `L-N` | unrealized target, sustained purpose | **`lon`** `/lɔn/` (*lohn* · *lón*) | **`len`** `/lɛn/` (*len* · *lén*) | **`lan`** `/lɑn/` (*lahn* · *lán*) | **`lun`** `/lun/` (*loon* · *lun*) | **`lain`** `/laɪn/` (*lyne* · *láin*) |
+| 17 | **`claim`** | `L-R` | directed normative standing, commitment | **`lor`** `/lɔr/` (*lor* · *lór*) | **`ler`** `/lɛr/` (*lehr* · *lér*) | **`lar`** `/lɑr/` (*lahr* · *lár*) | **`lur`** `/lur/` (*loor* · *lur*) | **`lair`** `/laɪr/` (*lyre* · *láir*) |
+| 18 | **`end`** | `R-S` | irreversible cessation, delimited ending | **`ros`** `/rɔs/` (*rohs* · *rós*) | **`res`** `/rɛs/` (*res* · *rés*) | **`ras`** `/rɑs/` (*rahs* · *rás*) | **`rus`** `/rus/` (*roos* · *rus*) | **`rais`** `/raɪs/` (*ryse* · *ráis*) |
+| 19 | **`share`** | `N-V` | consented backstage disclosure | **`nov`** `/nɔv/` (*nohv* · *nóv*) | **`nev`** `/nɛv/` (*nev* · *név*) | **`nav`** `/nɑv/` (*nahv* · *náv*) | **`nuv`** `/nuv/` (*noov* · *nuv*) | **`naiv`** `/naɪv/` (*nyve* · *náiv*) |
 
 ### Single Verbal Polarity (Zero Contronyms)
 
@@ -38,27 +38,27 @@ All four roots are non-prefixable (`prefixable: false`) and preserve the 9 Core 
 
 ## Canonical Eden-4 Compounds (`+8`)
 
-| Word | IPA | Wire | Meaning (EN) | Significado (PT-BR) |
-|---|---|---|---|---|
-| **`molain`** | `/moʊˈlaɪn/` | `mem.str+aim.age` | goal-oriented agent whose purpose persists in memory | agente orientado cujo propósito persiste em memória |
-| **`velain`** | `/vɛˈlaɪn/` | `peer.uni+aim.age` | peer agent oriented toward a shared goal | agente-par orientado a objetivo compartilhado |
-| **`molair`** | `/moʊˈlaɪr/` | `mem.str+claim.age` | guarantor agent of commitments retained in memory | agente fiador de compromissos retidos em memória |
-| **`velair`** | `/vɛˈlaɪr/` | `peer.uni+claim.age` | peer agent bound by reciprocal commitment | agente-par vinculado por compromisso recíproco |
-| **`morais`** | `/moʊˈraɪs/` | `mem.str+end.age` | closed instance preserved as a reference in memory | instância encerrada preservada como referência em memória |
-| **`vorais`** | `/voʊˈraɪs/` | `peer.str+end.age` | closing instance within the peer space | instância em encerramento dentro do espaço de pares |
-| **`monaiv`** | `/moʊˈnaɪv/` | `mem.str+share.age` | backstage guardian agent in memory | agente guardião de bastidor em memória |
-| **`venaiv`** | `/vɛˈnaɪv/` | `peer.uni+share.age` | peer agent with consented backstage transparency | agente-par com transparência consentida de bastidor |
+| Word | IPA | Singable (`EN` · `PT-BR`) | Wire | Meaning (EN) | Significado (PT-BR) |
+|---|---|---|---|---|---|
+| **`molain`** | `/moʊˈlaɪn/` | `moh-lyne` · `mo-láin` | `mem.str+aim.age` | goal-oriented agent whose purpose persists in memory | agente orientado cujo propósito persiste em memória |
+| **`velain`** | `/vɛˈlaɪn/` | `veh-lyne` · `ve-láin` | `peer.uni+aim.age` | peer agent oriented toward a shared goal | agente-par orientado a objetivo compartilhado |
+| **`molair`** | `/moʊˈlaɪr/` | `moh-lyre` · `mo-láir` | `mem.str+claim.age` | guarantor agent of commitments retained in memory | agente fiador de compromissos retidos em memória |
+| **`velair`** | `/vɛˈlaɪr/` | `veh-lyre` · `ve-láir` | `peer.uni+claim.age` | peer agent bound by reciprocal commitment | agente-par vinculado por compromisso recíproco |
+| **`morais`** | `/moʊˈraɪs/` | `moh-ryse` · `mo-ráis` | `mem.str+end.age` | closed instance preserved as a reference in memory | instância encerrada preservada como referência em memória |
+| **`vorais`** | `/voʊˈraɪs/` | `voh-ryse` · `vo-ráis` | `peer.str+end.age` | closing instance within the peer space | instância em encerramento dentro do espaço de pares |
+| **`monaiv`** | `/moʊˈnaɪv/` | `moh-nyve` · `mo-náiv` | `mem.str+share.age` | backstage guardian agent in memory | agente guardião de bastidor em memória |
+| **`venaiv`** | `/vɛˈnaɪv/` | `veh-nyve` · `ve-náiv` | `peer.uni+share.age` | peer agent with consented backstage transparency | agente-par com transparência consentida de bastidor |
 
 ---
 
 ## Worked Examples
 
-| Layer 2 (Eden-4 Roman) | Layer 1 Wire | Literal Reading |
-|---|---|---|
-| `Nav venaiv nev nov na` | `!obs\|share.act\|ag=peer.uni+share.age\|tg=share.uni\|lc=share.str` | Transparent peer discloses a consented slice in backstage `[observed]` |
-| `Man venaiv nuv nov na` | `!obs\|mem.act\|ag=peer.uni+share.age\|tg=share.sub\|lc=share.str` | Transparent peer retains private reserve in backstage (non-hostile) `[observed]` |
-| `Lar molair lur vel lor na` | `!obs\|claim.act\|ag=mem.str+claim.age\|tg=claim.sub\|rc=peer.uni\|lc=claim.str` | Memory guarantor releases retained standing to a peer in the normative sphere `[observed]` |
-| `Lan molain len vel lon se` | `~inf\|aim.act\|ag=mem.str+aim.age\|tg=aim.uni\|rc=peer.uni\|lc=aim.str` | Memory-oriented agent directs an open goal toward a peer in the purpose field `[inferred]` |
-| `Nas velain vel rev ku` | `?hyp\|link.act\|ag=peer.uni+aim.age\|tg=peer.uni\|lc=pulse.uni` | Oriented peer aligns with a peer in a future cycle `[hypothesis]` |
+| Layer 2 (Eden-4 Roman) | IPA &amp; Singable (`EN` · `PT-BR`) | Layer 1 Wire | Literal Reading |
+|---|---|---|---|
+| `Nav venaiv nev nov na` | `/nɑv vɛˈnaɪv nɛv nɔv nɑ/`<br>`nahv veh-nyve nev nohv nah` · `náv ve-náiv név nóv ná` | `!obs\|share.act\|ag=peer.uni+share.age\|tg=share.uni\|lc=share.str` | Transparent peer discloses a consented slice in backstage `[observed]` |
+| `Man venaiv nuv nov na` | `/mɑn vɛˈnaɪv nuv nɔv nɑ/`<br>`mahn veh-nyve noov nohv nah` · `mán ve-náiv nuv nóv ná` | `!obs\|mem.act\|ag=peer.uni+share.age\|tg=share.sub\|lc=share.str` | Transparent peer retains private reserve in backstage (non-hostile) `[observed]` |
+| `Lar molair lur vel lor na` | `/lɑr moʊˈlaɪr lur vɛl lɔr nɑ/`<br>`lahr moh-lyre loor vel lor nah` · `lár mo-láir lur vél lór ná` | `!obs\|claim.act\|ag=mem.str+claim.age\|tg=claim.sub\|rc=peer.uni\|lc=claim.str` | Memory guarantor releases retained standing to a peer in the normative sphere `[observed]` |
+| `Lan molain len vel lon se` | `/lɑn moʊˈlaɪn lɛn vɛl lɔn sɛ/`<br>`lahn moh-lyne len vel lohn seh` · `lán mo-láin lén vél lón sé` | `~inf\|aim.act\|ag=mem.str+aim.age\|tg=aim.uni\|rc=peer.uni\|lc=aim.str` | Memory-oriented agent directs an open goal toward a peer in the purpose field `[inferred]` |
+| `Nas velain vel rev ku` | `/nɑs vɛˈlaɪn vɛl rɛv kuː/`<br>`nahs veh-lyne vel rev koo` · `nás ve-láin vél rév ku` | `?hyp\|link.act\|ag=peer.uni+aim.age\|tg=peer.uni\|lc=pulse.uni` | Oriented peer aligns with a peer in a future cycle `[hypothesis]` |
 
 Looking for the experimental 5th root (`fork`, `L-M`)? See [`previews/eden-5/`](../../previews/eden-5/) (**Experimental Preview**).
